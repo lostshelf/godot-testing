@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://dydy08duw2lhf"]
 
+[ext_resource type="Script" uid="uid://o6pdithk1ohw" path="res://player.gd" id="1_4flbx"]
+
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sh265"]
 
 [node name="Player" type="Node2D" unique_id=1585934320]
+script = ExtResource("1_4flbx")
 
 [node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1620718136]
 
