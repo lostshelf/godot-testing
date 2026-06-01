@@ -6,6 +6,7 @@
 size = Vector2(1154, 198)
 
 [node name="Root" type="Node2D" unique_id=310634950]
+position = Vector2(581, 417)
 
 [node name="Ground" type="Node2D" parent="." unique_id=1615153804]
 
