@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://etk7cti113sw"]
 
 [ext_resource type="PackedScene" uid="uid://dydy08duw2lhf" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bj5ndbalqhqq7" path="res://platform.tscn" id="2_0xm2m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
 size = Vector2(1154, 198)
@@ -17,3 +18,13 @@ position = Vector2(0, 129)
 shape = SubResource("RectangleShape2D_7dm0k")
 
 [node name="Player" parent="." unique_id=1585934320 instance=ExtResource("1_ig7tw")]
+position = Vector2(-9, -235)
+
+[node name="Platform" parent="." unique_id=1913020623 instance=ExtResource("2_0xm2m")]
+position = Vector2(148, -51)
+
+[node name="Platform2" parent="." unique_id=1526595858 instance=ExtResource("2_0xm2m")]
+position = Vector2(393, -154)
+
+[node name="Platform3" parent="." unique_id=1127652141 instance=ExtResource("2_0xm2m")]
+position = Vector2(136, -250)

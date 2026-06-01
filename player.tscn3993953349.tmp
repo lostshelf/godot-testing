@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dydy08duw2lhf"]
+
+[ext_resource type="Script" uid="uid://o6pdithk1ohw" path="res://player.gd" id="1_4flbx"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sh265"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1907304347]
+script = ExtResource("1_4flbx")
+max_speed = null
+speed_step = null
+jump = 200
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2146511237]
+shape = SubResource("CapsuleShape2D_sh265")
