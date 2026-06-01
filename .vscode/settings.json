@@ -1,0 +1,9 @@
+{
+    "godotTools.editorPath.godot4": "C:\\Users\\Hadi Faraz\\Godot\\Editors\\.editor_config\\testing\\Godot_v4.6.3-stable_win64.exe",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": false,
+    "files.eol": "\n",
+    "files.exclude": {
+        "**/*.gd.uid": true
+    }
+}
